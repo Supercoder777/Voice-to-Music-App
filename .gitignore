@@ -1,0 +1,89 @@
+# Voice to Music App - Git Ignore File
+
+# Environment variables (contains API keys)
+.env
+*.env
+.env.local
+.env.production
+.env.staging
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Audio Files (generated recordings)
+*.wav
+*.mp3
+*.m4a
+*.flac
+recording_*.wav
+music_*.wav
+music_*.mp3
+enhanced_*.mp3
+*_BOOSTED.*
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Operating System
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Backup files
+*.backup
+*.bak
+*.orig
+
+# API Keys and Secrets
+secrets.json
+config.json
+credentials.json
+
+# Test files
+test_output/
+debug/
